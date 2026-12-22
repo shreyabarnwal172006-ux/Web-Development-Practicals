@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shreya Barnwal | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">Shreya.</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button type="button" id="theme-toggle" class="small-button" aria-pressed="false">Dark mode</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img class="avatar" src="photo.jpeg" alt="Photo of Shreya Barnwal" width="200" height="200">
+      <div>
+        <p class="eyebrow">Hello, I am</p>
+        <h1>Shreya Barnwal</h1>
+        <p class="role">Web Developer and CSE Student</p>
+        <p>I build clean, friendly websites and like trying AI tools to solve real problems.</p>
+        <div class="actions">
+          <a class="button" href="#projects">View Projects</a>
+          <a class="button outline" href="#contact">Say Hello</a>
+          <button type="button" id="greet" class="button outline">Greet me</button>
+        </div>
+        <p id="greeting" class="greeting" role="status"></p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am studying B.Tech in Computer Science and Engineering at Rungta College of Engineering and Technology, Bhilai. My interests are web development, AI tools and problem solving.</p>
+      <p>Hackathons attract me because they turn an idea into something working in a short time. I want to keep building web and AI solutions that are useful to people.</p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="timeline">
+        <li><h3>B.Tech, Computer Science and Engineering</h3><p>RCET Bhilai</p></li>
+        <li><h3>Class 12</h3><p>College of Commerce Arts and Science, BSEB, 2024</p></li>
+        <li><h3>Class 10</h3><p>Shivam Convent School, CBSE, 2022</p></li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid">
+        <article class="card"><h3>Frontend</h3><ul class="badges"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li></ul></article>
+        <article class="card"><h3>Programming &amp; Tools</h3><ul class="badges"><li>VS Code</li><li>GitHub</li><li>AI Tools</li></ul></article>
+        <article class="card"><h3>Soft Skills</h3><ul class="badges"><li>Problem Solving</li><li>Teamwork</li><li>Communication</li><li>Quick Learning</li></ul></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Introduction Page</h3>
+          <p>A personal page with my photo, education and hobbies.</p>
+          <ul class="badges"><li>HTML</li><li>CSS</li></ul>
+          <a class="button" href="../practical-1-intro/index.html">Open project</a>
+        </article>
+        <article class="card">
+          <h3>Student Registration Form</h3>
+          <p>A validated form with a table of sample students.</p>
+          <ul class="badges"><li>HTML5</li><li>Forms</li></ul>
+          <a class="button" href="../practical-2-registration/registration.html">Open project</a>
+        </article>
+        <article class="card">
+          <h3>RCET College Webpage</h3>
+          <p>A responsive landing page with course cards.</p>
+          <ul class="badges"><li>CSS Grid</li><li>Flexbox</li></ul>
+          <a class="button" href="../practical-3-college/index.html">Open project</a>
+        </article>
+        <article class="card">
+          <h3>JavaScript Calculator</h3>
+          <p>Four operations with error handling and history.</p>
+          <ul class="badges"><li>JavaScript</li><li>DOM</li></ul>
+          <a class="button" href="../practical-4-calculator/index.html">Open project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <!-- Replace these three placeholder links -->
+      <div class="grid">
+        <a class="card contact" href="mailto:shreyabarnwal172006@gmail.com"><strong>Email</strong><span>shreyabarnwal172006@gmail.com</span></a>
+        <a class="card contact" href="https://github.com/shreyabarnwal172006-ux" target="_blank" rel="noopener"><strong>GitHub</strong><span>github.com/shreyabarnwal172006-ux</span></a>
+        <a class="card contact" href="https://www.linkedin.com/in/shreya-barnwal-0419b427a" target="_blank" rel="noopener"><strong>LinkedIn</strong><span>linkedin.com/in/shreya-barnwal-0419b427a</span></a>
+      </div>
+      <form id="contact-form" class="card" novalidate>
+        <label for="name">Your name</label>
+        <input type="text" id="name" autocomplete="name">
+        <label for="email">Your email</label>
+        <input type="email" id="email" autocomplete="email">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4"></textarea>
+        <p id="form-error" class="error" role="alert"></p>
+        <button type="submit" class="button">Check message</button>
+        <small>Demo form: messages are not sent. Please use the email card above.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Shreya Barnwal</footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
